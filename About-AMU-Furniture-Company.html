@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - AMU Furniture Factory</title>
+  <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#FFD700",
+            secondary: "#000000",
+          },
+          borderRadius: {
+            none: "0px",
+            sm: "4px",
+            DEFAULT: "8px",
+            md: "12px",
+            lg: "16px",
+            xl: "20px",
+            "2xl": "24px",
+            "3xl": "32px",
+            full: "9999px",
+            button: "8px",
+          },
+        },
+      },
+    };
+  </script>
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("mobileMenu");
+      const desktopNav = document.getElementById("desktopNav");
+      const isMenuHidden = menu.classList.contains("hidden");
+
+      if (isMenuHidden) {
+        menu.classList.remove("hidden");
+        desktopNav.classList.add("force-hidden");
+      } else {
+        menu.classList.add("hidden");
+        desktopNav.classList.remove("force-hidden");
+      }
+    }
+
+    function closeMenu() {
+      const menu = document.getElementById("mobileMenu");
+      const desktopNav = document.getElementById("desktopNav");
+      menu.classList.add("hidden");
+      desktopNav.classList.remove("force-hidden");
+    }
+  </script>
+  <style>
+    :where([class^="ri-"])::before {
+      content: "\f3c2";
+    }
+
+    .hero-bg {
+      background-image: url("https://readdy.ai/api/search-image?query=modern%20furniture%20factory%20interior%20with%20professional%20craftsmen%20working%2C%20industrial%20manufacturing%20space%2C%20warm%20lighting%2C%20wooden%20furniture%20pieces%20in%20production%2C%20quality%20craftsmanship%20atmosphere%2C%20contemporary%20workspace%20design&width=1920&height=600&seq=about-hero&orientation=landscape");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .force-hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+  <header class="bg-black text-white py-4 px-6 relative">
+    <div class="max-w-7xl mx-auto flex items-center justify-between relative">
+      <!-- Logo -->
+      <div class="flex items-center flex-shrink-0 z-10">
+        <img src="logo2.png" width="100px" />
+        <div class="ml-2 font-bold leading-tight text-center">
+          <div class="text-yellow-300 block">FURNITURE</div>
+          <div class="text-white block">FACTORY</div>
+        </div>
+      </div>
+
+      <!-- Desktop nav -->
+      <nav id="desktopNav" class="hidden md:flex space-x-8 absolute left-1/2 transform -translate-x-1/2">
+        <a href="ME-AMU-Furniture-Collection.html"
+          class="hover:text-yellow-300 transition-colors cursor-pointer">HOME</a>
+        <a href="Product.html" class="hover:text-yellow-300 transition-colors cursor-pointer">Products</a>
+        <a href="About-AMU-Furniture-Company.html" class="hover:text-yellow-300 transition-colors cursor-pointer">About
+          Us</a>
+        <a href="AMU-Furniture-Services-Overview.html"
+          class="hover:text-yellow-300 transition-colors cursor-pointer">Our Service</a>
+        <a href="Contact-Us---AMU-Furniture.html" class="hover:text-yellow-300 transition-colors cursor-pointer">Contact
+          Us</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button class="md:hidden w-6 h-6 flex items-center justify-center z-10" aria-label="Open menu" type="button"
+        onclick="toggleMenu()">
+        <i class="ri-menu-line text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden hidden bg-black text-white mt-4 px-4 space-y-4">
+      <a onclick="closeMenu()" href="ME-AMU-Furniture-Collection.html" class="block hover:text-yellow-300">HOME</a>
+      <a onclick="closeMenu()" href="Product.html" class="block hover:text-yellow-300">Products</a>
+      <a onclick="closeMenu()" href="About-AMU-Furniture-Company.html" class="block hover:text-yellow-300">About Us</a>
+      <a onclick="closeMenu()" href="AMU-Furniture-Services-Overview.html" class="block hover:text-yellow-300">Our
+        Service</a>
+      <a onclick="closeMenu()" href="Contact-Us---AMU-Furniture.html" class="block hover:text-yellow-300">Contact Us</a>
+    </div>
+  </header>
+
+  <section class="hero-bg bg-black text-white py-24 relative">
+    <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+    <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+      <h1 class="text-6xl font-bold mb-6 bg-gradient-to-r from-primary to-yellow-300 bg-clip-text text-transparent">
+        Our Story
+      </h1>
+      <p class="text-2xl text-gray-200 max-w-3xl mx-auto">
+        Three decades of crafting exceptional furniture with passion,
+        precision, and commitment to affordable luxury
+      </p>
+    </div>
+  </section>
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="space-y-6">
+          <h2 class="text-4xl font-bold text-black mb-8">
+            The AMU Furniture Journey
+          </h2>
+          <p class="text-lg text-gray-700 leading-relaxed">
+            Founded in 2019, AMU Furniture began as a small family workshop
+            with a simple vision: to create beautiful, high-quality furniture
+            that everyone could afford. What started with just three craftsmen
+            has grown into one of the region's most trusted furniture
+            manufacturers.
+          </p>
+          <p class="text-lg text-gray-700 leading-relaxed">
+            Our founder,Shaikh Naseer, believed that luxury shouldn't
+            come at an unreachable price. This philosophy drives everything we
+            do today - from sourcing premium materials to implementing
+            innovative manufacturing processes that eliminate unnecessary
+            costs without compromising quality.
+          </p>
+          <p class="text-lg text-gray-700 leading-relaxed">
+            Today, we operate a state-of-the-art 5000 square foot facility,
+            employing over 20 skilled artisans and modern technology to
+            produce furniture that meets international standards while
+            maintaining our commitment to affordability.
+          </p>
+          <div class="pt-6">
+            <a href="https://readdy.ai/home/21f7a845-122f-436d-8ff8-e533bd71ad82/1fe8fb5a-9d94-45c7-9d54-389b9c22d9b2"
+              data-readdy="true"
+              class="inline-flex items-center text-primary hover:text-yellow-600 font-semibold text-lg transition-colors">
+              <div class="w-5 h-5 flex items-center justify-center mr-2">
+                <i class="ri-arrow-left-line"></i>
+              </div>
+              Back to Home
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <img
+            src="https://readdy.ai/api/search-image?query=modern%20furniture%20factory%20exterior%20building%20with%20professional%20architecture%2C%20industrial%20facility%20design%2C%20contemporary%20manufacturing%20plant%2C%20clean%20corporate%20environment%2C%20blue%20sky%20background&width=600&height=500&seq=factory-exterior&orientation=landscape"
+            alt="AMU Factory Exterior" class="rounded-lg shadow-xl w-full h-auto object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-black mb-6">
+          Our Mission & Values
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Guided by principles that have shaped our success for over 30 years
+        </p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="bg-gradient-to-br from-primary to-yellow-300 p-8 rounded-xl text-black">
+          <div class="w-16 h-16 flex items-center justify-center bg-black bg-opacity-20 rounded-full mb-6">
+            <i class="ri-target-line text-3xl text-black"></i>
+          </div>
+          <h3 class="text-2xl font-bold mb-4">Our Mission</h3>
+          <p class="text-lg">
+            To democratize luxury furniture by providing exceptional quality
+            at factory-direct prices, making beautiful homes accessible to
+            every family.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 gap-6">
+          <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+            <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full mb-4">
+              <i class="ri-heart-line text-xl text-black"></i>
+            </div>
+            <h4 class="text-xl font-bold mb-2 text-black">Quality First</h4>
+            <p class="text-gray-700">
+              Every piece undergoes rigorous quality control to ensure it
+              meets our exacting standards.
+            </p>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+            <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full mb-4">
+              <i class="ri-hand-heart-line text-xl text-black"></i>
+            </div>
+            <h4 class="text-xl font-bold mb-2 text-black">
+              Customer Centric
+            </h4>
+            <p class="text-gray-700">
+              Your satisfaction drives our innovation and continuous
+              improvement efforts.
+            </p>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 gap-6">
+          <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+            <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full mb-4">
+              <i class="ri-leaf-line text-xl text-black"></i>
+            </div>
+            <h4 class="text-xl font-bold mb-2 text-black">Sustainability</h4>
+            <p class="text-gray-700">
+              Responsible sourcing and eco-friendly practices for a better
+              tomorrow.
+            </p>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+            <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full mb-4">
+              <i class="ri-lightbulb-line text-xl text-black"></i>
+            </div>
+            <h4 class="text-xl font-bold mb-2 text-black">Innovation</h4>
+            <p class="text-gray-700">
+              Embracing new technologies while honoring traditional
+              craftsmanship.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-black mb-6">
+          Our Manufacturing Process
+        </h2>
+        <p class="text-xl text-gray-600">
+          From concept to completion, every step is carefully orchestrated
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="relative mb-6">
+            <div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+              <i class="ri-pencil-ruler-2-line text-3xl text-black"></i>
+            </div>
+            <div
+              class="absolute -top-2 -right-2 w-8 h-8 bg-black text-white rounded-full flex items-center justify-center text-sm font-bold">
+              1
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-black">Design & Planning</h3>
+          <p class="text-gray-600">
+            Expert designers create detailed blueprints combining aesthetics
+            with functionality
+          </p>
+          <img
+            src="https://readdy.ai/api/search-image?query=furniture%20design%20process%20with%20blueprints%20and%20sketches%2C%20professional%20designer%20workspace%2C%20technical%20drawings%2C%20modern%20design%20studio%20environment%2C%20creative%20planning%20stage&width=300&height=200&seq=design-process&orientation=landscape"
+            alt="Design Process" class="rounded-lg mt-4 w-full h-32 object-cover" />
+        </div>
+        <div class="text-center">
+          <div class="relative mb-6">
+            <div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+              <i class="ri-tree-line text-3xl text-black"></i>
+            </div>
+            <div
+              class="absolute -top-2 -right-2 w-8 h-8 bg-black text-white rounded-full flex items-center justify-center text-sm font-bold">
+              2
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-black">
+            Material Selection
+          </h3>
+          <p class="text-gray-600">
+            Premium hardwoods and fabrics sourced from certified sustainable
+            suppliers
+          </p>
+          <img
+            src="https://readdy.ai/api/search-image?query=premium%20wood%20materials%20selection%20for%20furniture%20manufacturing%2C%20hardwood%20lumber%20storage%2C%20quality%20timber%20inspection%2C%20sustainable%20wood%20sourcing%2C%20material%20warehouse&width=300&height=200&seq=material-selection&orientation=landscape"
+            alt="Material Selection" class="rounded-lg mt-4 w-full h-32 object-cover" />
+        </div>
+        <div class="text-center">
+          <div class="relative mb-6">
+            <div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+              <i class="ri-hammer-line text-3xl text-black"></i>
+            </div>
+            <div
+              class="absolute -top-2 -right-2 w-8 h-8 bg-black text-white rounded-full flex items-center justify-center text-sm font-bold">
+              3
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-black">Craftsmanship</h3>
+          <p class="text-gray-600">
+            Skilled artisans combine traditional techniques with modern
+            precision tools
+          </p>
+          <img
+            src="https://readdy.ai/api/search-image?query=skilled%20furniture%20craftsman%20working%20with%20precision%20tools%2C%20traditional%20woodworking%20techniques%2C%20artisan%20creating%20furniture%2C%20workshop%20craftsmanship%2C%20quality%20manufacturing&width=300&height=200&seq=craftsmanship&orientation=landscape"
+            alt="Craftsmanship" class="rounded-lg mt-4 w-full h-32 object-cover" />
+        </div>
+        <div class="text-center">
+          <div class="relative mb-6">
+            <div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+              <i class="ri-shield-check-line text-3xl text-black"></i>
+            </div>
+            <div
+              class="absolute -top-2 -right-2 w-8 h-8 bg-black text-white rounded-full flex items-center justify-center text-sm font-bold">
+              4
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-black">Quality Control</h3>
+          <p class="text-gray-600">
+            Rigorous testing and inspection ensure every piece meets our high
+            standards
+          </p>
+          <img
+            src="https://readdy.ai/api/search-image?query=furniture%20quality%20control%20inspection%20process%2C%20professional%20quality%20assurance%20testing%2C%20furniture%20inspection%20station%2C%20quality%20standards%20verification%2C%20manufacturing%20control&width=300&height=200&seq=quality-control&orientation=landscape"
+            alt="Quality Control" class="rounded-lg mt-4 w-full h-32 object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-black mb-6">
+          Quality Standards & Certifications
+        </h2>
+        <p class="text-xl text-gray-600">
+          Committed to excellence through rigorous quality assurance
+        </p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="space-y-8">
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+              <i class="ri-award-line text-xl text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold mb-2 text-black">
+                ISO 9001:2015 Certified
+              </h3>
+              <p class="text-gray-700">
+                International quality management standards ensuring consistent
+                excellence in every product.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+              <i class="ri-leaf-line text-xl text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold mb-2 text-black">
+                FSC Certified Materials
+              </h3>
+              <p class="text-gray-700">
+                All wood sourced from responsibly managed forests with full
+                chain of custody certification.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+              <i class="ri-test-tube-line text-xl text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold mb-2 text-black">
+                Rigorous Testing
+              </h3>
+              <p class="text-gray-700">
+                Every piece undergoes stress testing, durability assessment,
+                and safety compliance verification.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-4">
+            <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+              <i class="ri-shield-star-line text-xl text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold mb-2 text-black">
+                5 to 10-Year Warranty
+              </h3>
+              <p class="text-gray-700">
+                Comprehensive warranty coverage demonstrating our confidence
+                in product quality and durability.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-gray-50 p-6 rounded-xl text-center">
+            <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+              <i class="ri-medal-line text-2xl text-black"></i>
+            </div>
+            <h4 class="font-bold text-black">Quality Certified</h4>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-xl text-center">
+            <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+              <i class="ri-recycle-line text-2xl text-black"></i>
+            </div>
+            <h4 class="font-bold text-black">Eco Friendly</h4>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-xl text-center">
+            <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+              <i class="ri-safety-certificate-line text-2xl text-black"></i>
+            </div>
+            <h4 class="font-bold text-black">Safety Tested</h4>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-xl text-center">
+            <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+              <i class="ri-global-line text-2xl text-black"></i>
+            </div>
+            <h4 class="font-bold text-black">Global Standards</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold text-black mb-6">
+          Factory Information
+        </h2>
+        <p class="text-xl text-gray-600">
+          State-of-the-art facilities equipped for modern furniture
+          manufacturing
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+          <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+            <i class="ri-building-line text-2xl text-black"></i>
+          </div>
+          <h3 class="text-3xl font-bold text-black mb-2">5,000</h3>
+          <p class="text-gray-600 font-semibold">Square Feet Facility</p>
+        </div>
+        <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+          <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+            <i class="ri-team-line text-2xl text-black"></i>
+          </div>
+          <h3 class="text-3xl font-bold text-black mb-2">20</h3>
+          <p class="text-gray-600 font-semibold">Skilled Employees</p>
+        </div>
+        <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+          <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+            <i class="ri-tools-line text-2xl text-black"></i>
+          </div>
+          <h3 class="text-3xl font-bold text-black mb-2">50+</h3>
+          <p class="text-gray-600 font-semibold">Modern Machines</p>
+        </div>
+        <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+          <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+            <i class="ri-truck-line text-2xl text-black"></i>
+          </div>
+          <h3 class="text-3xl font-bold text-black mb-2">10,000+</h3>
+          <p class="text-gray-600 font-semibold">Annual Production</p>
+        </div>
+      </div>
+      <div class="mt-16 grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2">
+          <img
+            src="https://readdy.ai/api/search-image?query=modern%20furniture%20manufacturing%20facility%20interior%20with%20advanced%20machinery%2C%20production%20line%20setup%2C%20industrial%20workspace%2C%20contemporary%20factory%20floor%2C%20efficient%20manufacturing%20layout&width=800&height=400&seq=factory-interior&orientation=landscape"
+            alt="Factory Interior" class="rounded-xl shadow-lg w-full h-64 object-cover" />
+        </div>
+        <div class="space-y-6">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h4 class="text-lg font-bold mb-3 text-black">
+              Advanced Technology
+            </h4>
+            <p class="text-gray-600">
+              CNC machines, automated cutting systems, and precision assembly
+              tools ensure consistent quality.
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <h4 class="text-lg font-bold mb-3 text-black">
+              Efficient Production
+            </h4>
+            <p class="text-gray-600">
+              Streamlined workflows and lean manufacturing principles maximize
+              efficiency and minimize waste.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-black mb-6">
+            Meet Our Leadership Team
+          </h2>
+          <p class="text-xl text-gray-600">
+            Experienced professionals driving innovation and excellence
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="bg-gray-50 rounded-xl p-8 text-center">
+            <img
+              src="https://readdy.ai/api/search-image?query=professional%20middle-aged%20businessman%20in%20formal%20suit%2C%20confident%20executive%20portrait%2C%20corporate%20headshot%2C%20business%20leader%20photo%2C%20clean%20background&width=300&height=300&seq=ceo-portrait&orientation=squarish"
+              alt="CEO"
+              class="w-32 h-32 rounded-full mx-auto mb-6 object-cover"
+            />
+            <h3 class="text-xl font-bold mb-2 text-black">
+              Ahmad Muhammad Usman
+            </h3>
+            <p class="text-primary font-semibold mb-3">Founder & CEO</p>
+            <p class="text-gray-600">
+              30+ years of experience in furniture manufacturing and business
+              leadership. Visionary behind AMU's factory-direct approach.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-xl p-8 text-center">
+            <img
+              src="https://readdy.ai/api/search-image?query=professional%20female%20executive%20in%20business%20attire%2C%20confident%20woman%20leader%20portrait%2C%20corporate%20headshot%2C%20business%20professional%20photo%2C%20clean%20background&width=300&height=300&seq=coo-portrait&orientation=squarish"
+              alt="COO"
+              class="w-32 h-32 rounded-full mx-auto mb-6 object-cover"
+            />
+            <h3 class="text-xl font-bold mb-2 text-black">Sarah Mitchell</h3>
+            <p class="text-primary font-semibold mb-3">
+              Chief Operations Officer
+            </p>
+            <p class="text-gray-600">
+              Expert in supply chain management and production optimization.
+              Ensures seamless operations across all departments.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-xl p-8 text-center">
+            <img
+              src="https://readdy.ai/api/search-image?query=professional%20male%20designer%20in%20casual%20business%20attire%2C%20creative%20director%20portrait%2C%20design%20professional%20headshot%2C%20artistic%20leader%20photo%2C%20clean%20background&width=300&height=300&seq=designer-portrait&orientation=squarish"
+              alt="Head Designer"
+              class="w-32 h-32 rounded-full mx-auto mb-6 object-cover"
+            />
+            <h3 class="text-xl font-bold mb-2 text-black">David Chen</h3>
+            <p class="text-primary font-semibold mb-3">Head of Design</p>
+            <p class="text-gray-600">
+              Award-winning furniture designer with expertise in contemporary
+              and traditional styles. Leads our innovative design team.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-xl p-8 text-center">
+            <img
+              src="https://readdy.ai/api/search-image?query=professional%20quality%20manager%20in%20business%20suit%2C%20experienced%20manufacturing%20executive%20portrait%2C%20corporate%20quality%20control%20leader%2C%20clean%20background&width=300&height=300&seq=quality-manager-portrait&orientation=squarish"
+              alt="Quality Manager"
+              class="w-32 h-32 rounded-full mx-auto mb-6 object-cover"
+            />
+            <h3 class="text-xl font-bold mb-2 text-black">Robert Johnson</h3>
+            <p class="text-primary font-semibold mb-3">
+              Quality Assurance Manager
+            </p>
+            <p class="text-gray-600">
+              25 years in quality control and manufacturing standards. Maintains
+              our commitment to excellence in every product.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-xl p-8 text-center">
+            <img
+              src="https://readdy.ai/api/search-image?query=professional%20female%20sales%20director%20in%20business%20attire%2C%20confident%20marketing%20executive%20portrait%2C%20corporate%20sales%20leader%20headshot%2C%20clean%20background&width=300&height=300&seq=sales-director-portrait&orientation=squarish"
+              alt="Sales Director"
+              class="w-32 h-32 rounded-full mx-auto mb-6 object-cover"
+            />
+            <h3 class="text-xl font-bold mb-2 text-black">Maria Rodriguez</h3>
+            <p class="text-primary font-semibold mb-3">Sales Director</p>
+            <p class="text-gray-600">
+              Customer relationship expert focused on understanding client needs
+              and delivering exceptional service experiences.
+            </p>
+          </div>
+          <div class="bg-gray-50 rounded-xl p-8 text-center">
+            <img
+              src="https://readdy.ai/api/search-image?query=professional%20male%20production%20manager%20in%20industrial%20setting%2C%20manufacturing%20supervisor%20portrait%2C%20factory%20operations%20leader%2C%20clean%20background&width=300&height=300&seq=production-manager-portrait&orientation=squarish"
+              alt="Production Manager"
+              class="w-32 h-32 rounded-full mx-auto mb-6 object-cover"
+            />
+            <h3 class="text-xl font-bold mb-2 text-black">Michael Thompson</h3>
+            <p class="text-primary font-semibold mb-3">Production Manager</p>
+            <p class="text-gray-600">
+              Manufacturing specialist ensuring efficient production processes
+              and timely delivery of all furniture orders.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section> -->
+  </section>
+
+  <section class="py-20 bg-black text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-6">Factory Direct Advantage</h2>
+        <p class="text-xl text-gray-300">
+          Why buying direct from AMU saves you money without compromising
+          quality
+        </p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="space-y-8">
+          <div class="flex items-start space-x-6">
+            <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+              <i class="ri-money-dollar-circle-line text-2xl text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-2xl font-bold mb-3">Up to 40% Cost Savings</h3>
+              <p class="text-gray-300 text-lg">
+                By eliminating retailer markups and middleman costs, we pass
+                significant savings directly to you.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-6">
+            <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+              <i class="ri-shield-check-line text-2xl text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-2xl font-bold mb-3">Quality Control</h3>
+              <p class="text-gray-300 text-lg">
+                Direct oversight of every manufacturing step ensures
+                consistent quality and attention to detail.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-6">
+            <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+              <i class="ri-settings-3-line text-2xl text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-2xl font-bold mb-3">Customization Options</h3>
+              <p class="text-gray-300 text-lg">
+                Direct communication with our design team allows for
+                personalized modifications and custom orders.
+              </p>
+            </div>
+          </div>
+          <div class="flex items-start space-x-6">
+            <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-full flex-shrink-0">
+              <i class="ri-customer-service-2-line text-2xl text-black"></i>
+            </div>
+            <div>
+              <h3 class="text-2xl font-bold mb-3">Direct Support</h3>
+              <p class="text-gray-300 text-lg">
+                Immediate access to our expert team for questions, support,
+                and after-sales service.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="bg-gradient-to-br from-primary to-yellow-300 p-8 rounded-2xl text-black">
+            <h3 class="text-3xl font-bold mb-6 text-center">
+              Traditional Retail vs AMU Direct
+            </h3>
+            <div class="space-y-4">
+              <div class="flex justify-between items-center border-b border-black border-opacity-20 pb-2">
+                <span class="font-semibold">Manufacturing Cost</span>
+                <span>₹20,000</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-black border-opacity-20 pb-2">
+                <span class="font-semibold">Distributor Markup (30%)</span>
+                <span class="line-through text-red-600">₹6,000</span>
+              </div>
+              <div class="flex justify-between items-center border-b border-black border-opacity-20 pb-2">
+                <span class="font-semibold">Retailer Markup (50%)</span>
+                <span class="line-through text-red-600">₹13,000</span>
+              </div>
+              <div class="flex justify-between items-center border-b-2 border-black pb-2">
+                <span class="font-semibold">AMU Direct Price</span>
+                <span class="text-2xl font-bold">₹24,999</span>
+              </div>
+              <div class="text-center pt-4">
+                <p class="text-lg font-bold">You Save: ₹14,001 (36%)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <div class="text-2xl font-['Pacifico'] text-primary mb-4">AMU</div>
+          <p class="text-gray-300 mb-4">
+            Premium furniture factory delivering quality sofas directly to
+            your home.
+          </p>
+          <div class="flex space-x-4">
+            <div class="w-8 h-8 flex items-center justify-center">
+              <a href="https://www.facebook.com/share/16jzQuUwaz/"><i
+                  class="ri-facebook-fill text-xl hover:text-primary cursor-pointer"></i></a>
+            </div>
+            <div class="w-8 h-8 flex items-center justify-center">
+              <a href="https://www.instagram.com/amufurniturefactory/"><i
+                  class="ri-instagram-line text-xl hover:text-primary cursor-pointer"></i></a>
+            </div>
+            <div class="w-8 h-8 flex items-center justify-center">
+              <a href="https://wa.me/+918767288326">
+                <i class="ri-whatsapp-line text-xl hover:text-primary cursor-pointer"></i></a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2 text-gray-300">
+            <li><a href="ME-AMU-Furniture-Collection.html" class="hover:text-primary">Home</a></li>
+            <li><a href="Product.html" class="hover:text-primary">Products</a></li>
+            <li><a href="About-AMU-Furniture-Company.html" class="hover:text-primary">About Us</a></li>
+            <li><a href="AMU-Furniture-Services-Overview.html" class="hover:text-primary">Our Service</a></li>
+            <li><a href="Contact-Us---AMU-Furniture.html" class="hover:text-primary">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Categories</h3>
+          <ul class="space-y-2 text-gray-300">
+            <li><a href="#" class="hover:text-primary">Living Room</a></li>
+            <li><a href="#" class="hover:text-primary">L-Shaped</a></li>
+            <li><a href="#" class="hover:text-primary">Sectional</a></li>
+            <li><a href="#" class="hover:text-primary">Comfort Chair </a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Contact Info</h3>
+          <div class="space-y-2 text-gray-300">
+            <div class="flex items-center space-x-2">
+              <div class="w-5 h-5 flex items-center justify-center">
+                <i class="ri-phone-line"></i>
+              </div>
+              <a href="tel:+918767288326">+91 8767288326</a>
+            </div>
+            <div class="flex items-center space-x-2">
+              <div class="w-5 h-5 flex items-center justify-center">
+                <i class="ri-whatsapp-line text-green-500"></i>
+              </div>
+              <span>WhatsApp Business: <a href="https://wa.me/+918767288326" class="hover:text-primary">+91
+                  8767288326</a></span>
+            </div>
+            <p class="text-xs text-gray-500 ml-7 italic">Quick responses during business hours</p>
+            <div class="flex items-center space-x-2">
+              <div class="w-5 h-5 flex items-center justify-center">
+                <i class="ri-mail-line"></i>
+              </div>
+              <a href="mailto:amusofaa@gmail.com">amusofaa@gmail.com</a>
+            </div>
+            <div class="flex items-center space-x-2">
+              <div class="w-5 h-5 flex items-center justify-center">
+                <i class="ri-map-pin-line"></i>
+              </div>
+              <span>Gut No.3, Daulatpur, Maharashtra 431007, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2025 AMU Furniture Factory. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script id="mobile-navigation">
+    document.addEventListener("DOMContentLoaded", function () {
+      const mobileMenuButton = document.querySelector("button.md\\:hidden");
+      const nav = document.querySelector("nav");
+      if (mobileMenuButton && nav) {
+        mobileMenuButton.addEventListener("click", function () {
+          nav.classList.toggle("hidden");
+          nav.classList.toggle("flex");
+          nav.classList.toggle("flex-col");
+          nav.classList.toggle("absolute");
+          nav.classList.toggle("top-full");
+          nav.classList.toggle("left-0");
+          nav.classList.toggle("w-full");
+          nav.classList.toggle("bg-black");
+          nav.classList.toggle("p-4");
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>
